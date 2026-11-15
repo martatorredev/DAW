@@ -3,3 +3,9 @@
 *.class
 **/bin/
 **/out/
+
+# Documentos personales y material docente
+*.pdf
+*.gddoc
+curso-2026-2027/Programacion/UD03/UD03_preguntas_test.md
+curso-2026-2027/Programacion/UD03/UD03_guia_estudio_y_repaso.md

@@ -1,0 +1,5 @@
+
+# Java: archivos compilados
+*.class
+**/bin/
+**/out/

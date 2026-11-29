@@ -2,6 +2,12 @@ package com.prog03.figuras;
 
 public class Rectangulo {
 
+    /**
+     * Representa un rectángulo mediante base y altura.
+     * Permite calcular su área, comprobar si es cuadrado y contar
+     * cuántos objetos se han creado.
+     */
+
     private double base;
     private double altura;
     private static int creados;
@@ -43,4 +49,6 @@ public class Rectangulo {
     public static int getCreados(){
         return creados;
     }
+
+    
 }
